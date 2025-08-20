@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoRoster – AI Deployment Roster</title>
+  <meta name="description" content="AutoRoster is an AI-powered deployment roster system with fatigue tracking, compliance checks, and supervisor-friendly controls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AutoRoster",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Windows, macOS, Web",
+    "description": "AI-powered deployment roster with fatigue tracking, compliance checks, and supervisor-friendly controls.",
+    "offers": {
+      "@type": "AggregateOffer",
+      "lowPrice": "149",
+      "highPrice": "500",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CHARLESAI SOLUTION",
+      "identifier": {"@type":"PropertyValue","propertyID":"UEN","value":"53508795X"}
+    }
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/90 border-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="#" class="font-extrabold text-xl tracking-tight">AutoRoster</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-indigo-600">Features</a>
+        <a href="#how" class="hover:text-indigo-600">How it works</a>
+        <a href="#pricing" class="hover:text-indigo-600">Pricing</a>
+        <a href="#compliance" class="hover:text-indigo-600">Compliance</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center rounded-xl bg-indigo-600 px-4 py-2 text-white text-sm font-semibold shadow hover:bg-indigo-700">Request a Pilot</a>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium border-indigo-200 text-indigo-700 bg-indigo-50">AI roster • Fatigue-aware • Audit-ready</span>
+        <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold leading-tight">Deployment rosters that <span class="text-indigo-600">balance coverage & compliance</span>.</h1>
+        <p class="mt-4 text-lg text-slate-600">AutoRoster generates shift assignments with built-in fatigue tracking, MOM-style constraints, and supervisor-friendly overrides. Export to Excel, annotate violations, and stay audit-ready.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="#contact" class="rounded-xl bg-slate-900 text-white px-5 py-3 text-sm font-semibold shadow hover:bg-slate-800">Discuss a pilot</a>
+          <a href="#features" class="rounded-xl border px-5 py-3 text-sm font-semibold hover:bg-white">Explore features</a>
+        </div>
+        <p class="mt-4 text-xs text-slate-500">* For pilots, invoicing is handled directly. Card payments will be enabled later.</p>
+      </div>
+      <div class="lg:pl-8">
+        <div class="rounded-2xl shadow-lg border bg-white p-4 bg-gradient-to-br from-white to-slate-50">
+          <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop" alt="Dashboard preview" class="rounded-xl w-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <h2 class="text-2xl font-bold">Key features</h2>
+    <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Fatigue model</h3>
+        <p class="mt-1 text-sm text-slate-600">Composite Physical + Mental fatigue, recovery posts, and thresholds to auto-suggest VMS/ATO recovery days.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Compliance checks</h3>
+        <p class="mt-1 text-sm text-slate-600">12-day rule validator, weekly hours tracker, and override comment tags for auditable exceptions.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Role-aware assignment</h3>
+        <p class="mt-1 text-sm text-slate-600">Config-driven IC/Leader/Vice eligibility, TSO rotation, and round-robin fairness.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Excel exports</h3>
+        <p class="mt-1 text-sm text-slate-600">Preformatted weekly sheets, protected logic cells, and color-coded fatigue ranges.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">ReliefMatch mode</h3>
+        <p class="mt-1 text-sm text-slate-600">Identify shortfalls and list qualified relief officers without reassigning the entire site.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Config-first design</h3>
+        <p class="mt-1 text-sm text-slate-600">Universal <code>config.xlsx</code> powers posts, roles, constraints, and export naming—no hardcoded values.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <h2 class="text-2xl font-bold">How it works</h2>
+    <ol class="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-6 list-decimal list-inside">
+      <li class="rounded-2xl shadow-lg border bg-white p-5"><span class="font-semibold">Upload</span><br><span class="text-sm text-slate-600">Provide weekly raw data via a guided template.</span></li>
+      <li class="rounded-2xl shadow-lg border bg-white p-5"><span class="font-semibold">Generate</span><br><span class="text-sm text-slate-600">The engine assigns posts using fatigue, role, and rotation logic.</span></li>
+      <li class="rounded-2xl shadow-lg border bg-white p-5"><span class="font-semibold">Validate</span><br><span class="text-sm text-slate-600">Compliance module flags 12-day stretches, hours, and conflicts.</span></li>
+      <li class="rounded-2xl shadow-lg border bg-white p-5"><span class="font-semibold">Export</span><br><span class="text-sm text-slate-600">Download Excel with comments and a clean, auditable layout.</span></li>
+    </ol>
+  </section>
+
+  <section id="pricing" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <h2 class="text-2xl font-bold">Pricing</h2>
+    <p class="mt-2 text-sm text-slate-600">Pilot via invoice/transfer. Card payments coming soon.</p>
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl shadow-lg border bg-white p-6">
+        <h3 class="text-lg font-semibold">Lite</h3>
+        <div class="mt-2 text-3xl font-extrabold">$149<span class="text-base font-medium text-slate-500">/mo</span></div>
+        <ul class="mt-4 text-sm text-slate-600 space-y-1">
+          <li>1 site</li>
+          <li>Roster mode</li>
+          <li>Email support</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-6" style="box-shadow: 0 0 0 2px rgba(79,70,229,0.6) inset;">
+        <h3 class="text-lg font-semibold">Standard</h3>
+        <div class="mt-2 text-3xl font-extrabold">$299<span class="text-base font-medium text-slate-500">/mo</span></div>
+        <ul class="mt-4 text-sm text-slate-600 space-y-1">
+          <li>Up to 5 sites</li>
+          <li>Roster + ReliefMatch</li>
+          <li>Priority support</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-6">
+        <h3 class="text-lg font-semibold">Pro</h3>
+        <div class="mt-2 text-3xl font-extrabold">$500<span class="text-base font-medium text-slate-500">/mo</span></div>
+        <ul class="mt-4 text-sm text-slate-600 space-y-1">
+          <li>10 sites</li>
+          <li>Advanced validator</li>
+          <li>Custom onboarding</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="compliance" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <h2 class="text-2xl font-bold">Compliance & Security</h2>
+    <div class="mt-4 grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Audit-friendly exports</h3>
+        <p class="mt-1 text-sm text-slate-600">Validator flags are inserted as cell comments with predefined tags for MOM/audit review.</p>
+      </div>
+      <div class="rounded-2xl shadow-lg border bg-white p-5">
+        <h3 class="font-semibold">Data control</h3>
+        <p class="mt-1 text-sm text-slate-600">Config-first design keeps client data local where possible. Optional cloud hosting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="rounded-2xl shadow-lg border bg-white p-8">
+      <h2 class="text-2xl font-bold">Contact</h2>
+      <p class="mt-2 text-sm text-slate-600">Interested in a pilot? Email us and we’ll arrange direct invoicing for now.</p>
+      <div class="mt-4">
+        <a href="mailto:charlesai.solution@gmail.com" class="inline-flex items-center rounded-xl bg-indigo-600 px-5 py-3 text-white font-semibold hover:bg-indigo-700">charlesai.solution@gmail.com</a>
+      </div>
+      <p class="mt-3 text-xs text-slate-500">Business registered as CHARLESAI SOLUTION. UEN: 53508795X</p>
+    </div>
+  </section>
+
+  <footer class="border-t py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-600 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div>
+        <div class="font-semibold">CHARLESAI SOLUTION</div>
+        <div class="text-xs">Sole Proprietorship • UEN: <span class="font-mono">53508795X</span></div>
+        <div class="text-xs">Address: 641B PUNGGOL DRIVE, #03-317, THE MEADOWS, SINGAPORE 822641</div>
+      </div>
+      <div class="flex gap-4 text-xs">
+        <a href="#" onclick="document.getElementById('pp').showModal();return false;" class="hover:text-slate-900">Privacy</a>
+        <a href="#" onclick="document.getElementById('tos').showModal();return false;" class="hover:text-slate-900">Terms</a>
+      </div>
+    </div>
+    <dialog id="pp" class="p-0 rounded-xl w-[min(750px,92vw)]">
+      <div class="p-6">
+        <h3 class="text-lg font-semibold">Privacy Policy (Short)</h3>
+        <p class="mt-2 text-sm text-slate-700">We collect only necessary contact information for pilots and support. Operational roster data remains your property. We do not sell personal data. For any request, email charlesai.solution@gmail.com.</p>
+        <div class="mt-4 text-right"><button class="rounded-lg border px-3 py-1.5" onclick="document.getElementById('pp').close()">Close</button></div>
+      </div>
+    </dialog>
+    <dialog id="tos" class="p-0 rounded-xl w-[min(750px,92vw)]">
+      <div class="p-6">
+        <h3 class="text-lg font-semibold">Terms (Short)</h3>
+        <p class="mt-2 text-sm text-slate-700">During pilots, the software is provided “as is” without uptime guarantees. Payment is handled by invoice/transfer. Full subscription terms will apply upon commercial launch.</p>
+        <div class="mt-4 text-right"><button class="rounded-lg border px-3 py-1.5" onclick="document.getElementById('tos').close()">Close</button></div>
+      </div>
+    </dialog>
+  </footer>
+</body>
+</html>
